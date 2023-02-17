@@ -22,7 +22,7 @@ The Xyna Factory Manager is part of the [Xyna Modeller](https://github.com/GIP-S
 | storable-instances | |
 | time-controlled-orders | |
 | workflow-tester | |
-| xo | contains all data types required for the factory |
+| xo | contains all data types required for the [Xyna Factory Manager](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Factory-Manager) |
 | xyna-properties | |
 
 ### Further Information
