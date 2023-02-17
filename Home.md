@@ -12,27 +12,18 @@ The Xyna Factory Manager is part of the [Xyna Modeller](https://github.com/GIP-S
 | capacities | Content Cell  |
 | cronlike-orders | Content Cell  |
 | deployment-items | Content Cell  |
-| locale | Content Cell  |
-
-
-
-
-* administrative-vetoes:
-* capacities:
-* cronlike-orders:
-* deployment-items:
-* locale:
-* misc:
-* order-input-sources:
-* order-types:
-* plugin:
-* reusable-components:
-* runtime-contexts:
-* storable-instances:
-* time-controlled-orders:
-* workflow-tester:
-* xo: contains all data types required for the factory
-* xyna-properties:
+| locale | contains the translation files for German and English  |
+| misc | Content Cell  |
+| order-input-sources | Content Cell  |
+| order-types | Content Cell  |
+| plugin | Content Cell  |
+| reusable-components | Content Cell  |
+| runtime-contexts | Content Cell  |
+| storable-instances |
+| time-controlled-orders |
+| workflow-tester |
+| xo | contains all data types required for the factory |
+| xyna-properties |
 
 | First Header  | Second Header |
 | ------------- | ------------- |
