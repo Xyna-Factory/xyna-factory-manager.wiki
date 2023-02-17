@@ -6,6 +6,17 @@ The Xyna Factory Manager bundles the management of [Order Types](https://github.
 The Xyna Factory Manager is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna-modeller) repository and integrated into it as a submodule.
 
 ### Code Explanation
+| Folder | Explanation |
+| ------------- | ------------- |
+| administrative-vetoes  | Content Cell  |
+| capacities | Content Cell  |
+| cronlike-orders | Content Cell  |
+| deployment-items | Content Cell  |
+| locale | Content Cell  |
+
+
+
+
 * administrative-vetoes:
 * capacities:
 * cronlike-orders:
