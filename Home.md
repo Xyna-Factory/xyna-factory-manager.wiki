@@ -9,7 +9,7 @@ The Xyna Factory Manager is part of the [Xyna Modeller](https://github.com/GIP-S
 | Folder | Explanation |
 | ------------- | ------------- |
 | administrative-vetoes  |  |
-| capacities |  |
+| capacities | contains all files for the submenu capacities |
 | cronlike-orders | |
 | deployment-items | |
 | locale | contains the translation files for German and English  |
