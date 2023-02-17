@@ -25,11 +25,6 @@ The Xyna Factory Manager is part of the [Xyna Modeller](https://github.com/GIP-S
 | xo | contains all data types required for the factory |
 | xyna-properties | |
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 ### Further Information
 * [Xyna Factory Manager](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Factory-Manager)
 * [Cron like Order](https://github.com/GIP-SmartMercial/xyna/wiki/Cron-like-Order)
